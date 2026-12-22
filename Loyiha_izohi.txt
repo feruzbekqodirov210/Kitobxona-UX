@@ -1,0 +1,32 @@
+KITOBXONA UX — LOYIHA IZOHИ
+
+Maqsad:
+Maktab kutubxonasi uchun raqamli xizmat yaratishdan oldin o‘quvchilarning odatlari, ehtiyojlari va muammolarini intervyu orqali aniqlash.
+
+Sayt imkoniyatlari:
+- 5 ta ochiq intervyu savoli;
+- ishtirokchi kodi, sinfi va sana maydonlari;
+- javoblarni brauzerda saqlash;
+- saqlangan intervyular ro‘yxati va o‘chirish;
+- 5 ballik baholash mezoni;
+- intervyularni JSON formatida eksport qilish;
+- telefon va kompyuter ekraniga mos dizayn.
+
+Intervyu savollari:
+1. Bo‘sh vaqtingizda odatda nimalar bilan shug‘ullanasiz va yangi ma’lumot yoki kitoblarni qayerdan topasiz?
+2. Maktabdagi dars yoki mustaqil tayyorgarlik uchun kerakli kitob va ma’lumotlarni qanday izlaysiz?
+3. Kutubxonadan foydalanganingizda qanday qiyinchiliklarga duch kelasiz? Biror misol keltira olasizmi?
+4. Sizga kerakli kitobni topish jarayonida nimalar yordam beradi va nimalar vaqtni oladi?
+5. Maktab kutubxonasi xizmatlarini yaxshilash uchun qanday o‘zgarishlarni taklif qilgan bo‘lardingiz?
+
+Baholash:
+Har bir talab 1 ball, jami 5 ball. Talablar: kamida 5 savol; ha/yo‘q savollari yo‘qligi; yo‘naltiruvchi so‘zlar yo‘qligi; birinchi savol keng kontekstda bo‘lishi; kamida 3 ta ochiq so‘roq so‘zi qatnashishi.
+
+Texnologiyalar:
+HTML5, CSS3, JavaScript (Vanilla), localStorage.
+
+Ishga tushirish:
+index.html faylini brauzerda oching. GitHub Pages orqali internetga chiqarish uchun README.md ichidagi ko‘rsatmaga amal qiling.
+
+Eslatma:
+Intervyu ma’lumotlari faqat foydalanilgan brauzerda saqlanadi. Doimiy onlayn ma’lumotlar bazasi yoki serverga yuborish funksiyasi ushbu versiyaga kiritilmagan.

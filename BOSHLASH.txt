@@ -1,0 +1,24 @@
+KITOBXONA UX — ISHGA TUSHIRISH VA GITHUB PAGES
+
+LOCAL:
+1. ZIP faylni Extract / Извлечь qiling.
+2. Ichidagi Kitobxona_UX_Loyiha_TUZATILGAN papkasini oching.
+3. index.html faylini Chrome yoki Edge'da oching.
+4. index.html bilan bir joyda css/ va js/ papkalari qolishi shart.
+5. Savollarning o‘zi HTML ichida turadi; JavaScript o‘chgan holatda ham savollar ko‘rinadi.
+
+GITHUB PAGES'GA YANGILASH:
+1. GitHub repository: feruzbekqodirov210/Kitobxona-UX
+2. Repository ichidagi eski index.html faylini yangisiga almashtiring.
+3. css papkasidagi style.css va js papkasidagi app.js fayllarini ham yuklang.
+4. Barcha fayllar repository'ning asosiy papkasida (root) bo‘lsin:
+   index.html
+   css/style.css
+   js/app.js
+5. Commit changes qiling. Settings → Pages bo‘limida main branch va /(root) tanlangan bo‘lsin.
+6. Saytni ochganda Ctrl + F5 bosing yoki brauzer keshini yangilang.
+
+ESLATMA:
+- Intervyular shu brauzer qurilmasida saqlanadi.
+- Ma’lumotlar serverga yuborilmaydi.
+- Eski HTML faylni almashtirib, CSS/JS papkalarini yuklamasangiz, yangilangan versiya to‘liq ishlamaydi.

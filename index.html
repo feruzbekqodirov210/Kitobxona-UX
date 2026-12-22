@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Maktab kutubxonasi uchun UX tadqiqoti va foydalanuvchi intervyusi">
+  <title>Kitobxona UX — Foydalanuvchi tadqiqoti</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="Kitobxona UX bosh sahifa"><span class="brand-mark">K</span><span>Kitobxona <b>UX</b></span></a>
+    <nav><a href="#intervyu">Intervyu</a><a href="#baholash">Baholash</a><a href="#natijalar">Natijalar</a></nav>
+    <span class="status"><i></i> Tadqiqot loyihasi</span>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="hero-copy">
+        <span class="eyebrow">2-BOB · UX TADQIQOTLARI</span>
+        <h1>O‘quvchi ehtiyojlarini <em>tinglang.</em></h1>
+        <p>Maktab kutubxonasi uchun raqamli xizmat yaratishdan oldin o‘quvchilarning odatlari, muammolari va kutubxonadan kutganlarini o‘rganing.</p>
+        <a class="primary-btn" href="#intervyu">Intervyuni boshlash <span>↗</span></a>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="orb orb-one"></div><div class="orb orb-two"></div>
+        <div class="book-stack"><div class="book book-a"></div><div class="book book-b"></div><div class="book book-c"></div></div>
+        <div class="note-card"><span>UX INSIGHT</span><strong>Avval inson.<br>Keyin mahsulot.</strong><small>01 / RESEARCH</small></div>
+      </div>
+    </section>
+
+    <section class="stats">
+      <div><strong id="respondentCount">0</strong><span>Yozib olingan intervyu</span></div>
+      <div><strong>5</strong><span>Asosiy savol</span></div>
+      <div><strong>5 ball</strong><span>Baholash mezoni</span></div>
+      <div><strong>100%</strong><span>Ochiq savollar</span></div>
+    </section>
+
+    <section class="section-heading" id="intervyu">
+      <div><span class="eyebrow">E21 · AMALIY TOPSHIRIQ</span><h2>Foydalanuvchi intervyusi</h2><p>Har bir o‘quvchi bilan suhbat o‘tkazing va javoblarni qayd eting.</p></div>
+      <span class="tag">Taxminiy vaqt: 5–7 daqiqa</span>
+    </section>
+
+    <div class="workspace">
+      <aside class="side-card">
+        <div class="side-title"><span class="icon">✦</span><div><b>Intervyu yo‘riqnomasi</b><small>Suhbatdan oldin o‘qing</small></div></div>
+        <ol class="guide">
+          <li><b>Rahat muhit yarating.</b><span>O‘quvchiga javoblari baholanmasligini tushuntiring.</span></li>
+          <li><b>Diqqat bilan tinglang.</b><span>Gapini bo‘lmang, kerak bo‘lsa aniqlashtiring.</span></li>
+          <li><b>Betaraf bo‘ling.</b><span>Javobni ma’lum tomonga yo‘naltirmang.</span></li>
+          <li><b>Qayd yozing.</b><span>O‘quvchining fikrini imkon qadar o‘z so‘zlari bilan saqlang.</span></li>
+        </ol>
+        <div class="tip"><b>💡 Eslatma</b><p>“To‘g‘rimi?”, “Shundaymi?” kabi yo‘naltiruvchi savollardan foydalanmang. “Nima uchun?” yoki “Qanday qilib?” deb aniqlashtiring.</p></div>
+      </aside>
+
+      <section class="form-card">
+        <div class="form-head"><div><span class="eyebrow">YANGI SUHBAT</span><h3>Ishtirokchi ma’lumotlari</h3></div><span class="step">01 / 02</span></div>
+        <div class="fields">
+          <label>Ishtirokchi kodi <input id="participant" type="text" placeholder="Masalan: O‘quvchi-01"></label>
+          <label>Sinf <input id="grade" type="text" placeholder="Masalan: 9-A"></label>
+          <label>Sana <input id="date" type="date"></label>
+        </div>
+        <div class="question-intro"><span class="eyebrow">ASOSIY SAVOLLAR</span><p>Quyidagi savollar ochiq shaklda tuzilgan. Har bir savolga batafsil javob yozing.</p></div>
+        <div id="questions" class="questions">
+          <div class="question">
+            <div class="question-top"><span class="number">01</span><label for="answer0">Bo‘sh vaqtingizda odatda nimalar bilan shug‘ullanasiz va yangi ma’lumot yoki kitoblarni qayerdan topasiz?</label></div>
+            <textarea id="answer0" placeholder="O‘quvchining javobini shu yerga yozing..."></textarea>
+          </div>
+          <div class="question">
+            <div class="question-top"><span class="number">02</span><label for="answer1">Maktabdagi dars yoki mustaqil tayyorgarlik uchun kerakli kitob va ma’lumotlarni qanday izlaysiz?</label></div>
+            <textarea id="answer1" placeholder="O‘quvchining javobini shu yerga yozing..."></textarea>
+          </div>
+          <div class="question">
+            <div class="question-top"><span class="number">03</span><label for="answer2">Kutubxonadan foydalanganingizda qanday qiyinchiliklarga duch kelasiz? Biror misol keltira olasizmi?</label></div>
+            <textarea id="answer2" placeholder="O‘quvchining javobini shu yerga yozing..."></textarea>
+          </div>
+          <div class="question">
+            <div class="question-top"><span class="number">04</span><label for="answer3">Sizga kerakli kitobni topish jarayonida nimalar yordam beradi va nimalar vaqtni oladi?</label></div>
+            <textarea id="answer3" placeholder="O‘quvchining javobini shu yerga yozing..."></textarea>
+          </div>
+          <div class="question">
+            <div class="question-top"><span class="number">05</span><label for="answer4">Maktab kutubxonasi xizmatlarini yaxshilash uchun qanday o‘zgarishlarni taklif qilgan bo‘lardingiz?</label></div>
+            <textarea id="answer4" placeholder="O‘quvchining javobini shu yerga yozing..."></textarea>
+          </div>
+        </div>
+        <div class="form-actions"><button class="secondary-btn" id="clearBtn" type="button">Tozalash</button><button class="primary-btn" id="saveBtn" type="button">Intervyuni saqlash <span>→</span></button></div>
+        <p id="formMessage" class="message" role="status"></p>
+      </section>
+    </div>
+
+    <section class="section-heading lower" id="baholash">
+      <div><span class="eyebrow">TOPSHIRIQ TALABLARI</span><h2>5 ballik baholash</h2><p>Ustozingiz ko‘rsatgan mezonlar asosida loyihani tekshiring.</p></div>
+      <span class="score-pill" id="scoreTotal">0 / 5 ball</span>
+    </section>
+    <section class="rubric-card">
+      <div class="rubric-head"><div><h3>Tekshiruv ro‘yxati</h3><p>Har bir bajarilgan talab 1 ball.</p></div><span class="rubric-icon">✓</span></div>
+      <div class="rubric-list">
+        <label><input type="checkbox" class="rubric-check"><span><b>Kamida 5 ta savol</b><small>Barcha savollar alohida qatorda berilgan va “?” bilan tugaydi.</small></span><strong>1 ball</strong></label>
+        <label><input type="checkbox" class="rubric-check"><span><b>Ha/yo‘q savollari yo‘q</b><small>Savollar “...mi?” shaklida yopiq javob talab qilmaydi.</small></span><strong>1 ball</strong></label>
+        <label><input type="checkbox" class="rubric-check"><span><b>Yo‘naltiruvchi so‘zlar yo‘q</b><small>“To‘g‘rimi?”, “Shundaymi?”, “Yoqdimi?” kabi iboralar ishlatilmagan.</small></span><strong>1 ball</strong></label>
+        <label><input type="checkbox" class="rubric-check"><span><b>Birinchi savol keng kontekstda</b><small>Savol ilova haqida emas, o‘quvchining odatlari haqida.</small></span><strong>1 ball</strong></label>
+        <label><input type="checkbox" class="rubric-check"><span><b>Kamida 3 ta ochiq so‘roq so‘zi</b><small>Masalan: qanday, nima, qachon, qayerda, qaysi, nega, nechta.</small></span><strong>1 ball</strong></span></label>
+      </div>
+      <div class="rubric-footer"><span>Joriy natija</span><strong id="rubricResult">0 / 5</strong></div>
+    </section>
+
+    <section class="section-heading lower" id="natijalar">
+      <div><span class="eyebrow">TADQIQOT NATIJALARI</span><h2>Saqlangan intervyular</h2><p>Yozuvlar ushbu brauzer qurilmasida saqlanadi.</p></div>
+      <button class="outline-btn" id="exportBtn" type="button">JSON eksport ↗</button>
+    </section>
+    <section class="results-card">
+      <div class="results-top"><b>Intervyu arxivi</b><span id="archiveLabel">Hozircha yozuv yo‘q</span></div>
+      <div id="resultsList" class="results-list"><div class="empty"><span>▤</span><b>Hali intervyu saqlanmagan</b><p>Birinchi suhbatni yuqoridagi forma orqali kiriting.</p></div></div>
+    </section>
+
+    <section class="insight-banner">
+      <div><span class="eyebrow">KEYINGI QADAM</span><h2>Javoblardan yechimga.</h2><p>Intervyularni taqqoslang, takrorlanayotgan muammolarni toping va kutubxona xizmatini o‘quvchi ehtiyojlariga moslang.</p></div>
+      <div class="insight-mark">UX<br><span>→</span></div>
+    </section>
+    <footer><span>Kitobxona UX · O‘quv loyihasi</span><span>HTML · CSS · JavaScript</span></footer>
+  </main>
+  <script src="js/app.js"></script>
+</body>
+</html>
